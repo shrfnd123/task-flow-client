@@ -3,58 +3,10 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="bg-gradient-to-br from-gray-50 via-white to-blue-50 min-h-screen overflow-x-hidden relative">
-      {/* Floating Particles */}
-      <div
-        className="particle"
-        style={{
-          width: 80,
-          height: 80,
-          top: "10%",
-          left: "10%",
-          animationDelay: "0s",
-        }}
-      ></div>
-      <div
-        className="particle"
-        style={{
-          width: 60,
-          height: 60,
-          top: "60%",
-          left: "80%",
-          animationDelay: "2s",
-        }}
-      ></div>
-      <div
-        className="particle"
-        style={{
-          width: 100,
-          height: 100,
-          top: "80%",
-          left: "15%",
-          animationDelay: "4s",
-        }}
-      ></div>
-      <div
-        className="particle"
-        style={{
-          width: 70,
-          height: 70,
-          top: "30%",
-          left: "85%",
-          animationDelay: "6s",
-        }}
-      ></div>
-
       {/* NAVIGATION */}
       <nav className="fixed top-0 left-0 w-full glass-effect shadow-lg z-50">
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-          <h1 className="flex items-center gap-3 text-4xl font-bold gradient-text">
-            <Image
-              src="/images/logo.png"
-              alt="TaskFlow Logo"
-              width={64}
-              height={64}
-            />
+          <h1 className="flex items-center gap-3 text-4xl font-bold gradient-text text-gray-400">
             TaskFlow
           </h1>
           <ul className="hidden md:flex space-x-8 font-semibold text-gray-700">
@@ -87,7 +39,7 @@ export default function Home() {
       {/* HERO SECTION */}
       <section
         id="home"
-        className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-16 px-10 pt-28"
+        className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-16 px-10"
       >
         {/* Text */}
         <div className="md:w-1/2 space-y-8 fade-in-up">
@@ -153,7 +105,7 @@ export default function Home() {
                   />
                 </svg>
               </div>
-              <h3 className="text-3xl font-bold gradient-text mb-2">
+              <h3 className="text-3xl font-bold gradient-text mb-2 text-gray-600">
                 Welcome Back
               </h3>
               <p className="text-gray-600">Login to continue to TaskFlow</p>
@@ -163,12 +115,17 @@ export default function Home() {
               <input
                 type="email"
                 placeholder="Email Address"
-                className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none"
+                className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl 
+             focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none 
+             placeholder-gray-400"
               />
+
               <input
                 type="password"
                 placeholder="Password"
-                className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none"
+                className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl 
+             focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none 
+             placeholder-gray-400"
               />
               <select className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none appearance-none bg-white text-gray-700 font-medium cursor-pointer">
                 <option value="" disabled selected>
