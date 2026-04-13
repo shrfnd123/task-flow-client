@@ -18,4 +18,4 @@ RUN npm run build
 EXPOSE 3000
 
 # Step 7: Start Next.js in production mode
-CMD ["npm", "start"]
+CMD ["npm", "start","dev"]
