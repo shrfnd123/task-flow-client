@@ -1,41 +1,10 @@
-import Image from "next/image";
+import Header from "./layouts/header";
 
 export default function Home() {
   return (
     <div className="bg-gradient-to-br from-gray-50 via-white to-blue-50 min-h-screen overflow-x-hidden relative">
       {/* NAVIGATION */}
-      <nav className="fixed top-0 left-0 w-full glass-effect shadow-lg z-50">
-        <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-          <h1 className="flex items-center gap-3 text-4xl font-bold gradient-text text-gray-400">
-            TaskFlow
-          </h1>
-          <ul className="hidden md:flex space-x-8 font-semibold text-gray-700">
-            <li>
-              <a href="#home" className="hover:text-blue-900 relative group">
-                Home
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 group-hover:w-full transition-all duration-300"></span>
-              </a>
-            </li>
-            <li>
-              <a href="#about" className="hover:text-blue-900 relative group">
-                About
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 group-hover:w-full transition-all duration-300"></span>
-              </a>
-            </li>
-            <li>
-              <a
-                href="#features"
-                className="hover:text-blue-900 relative group"
-              >
-                Features
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 group-hover:w-full transition-all duration-300"></span>
-              </a>
-            </li>
-          </ul>
-          <button className="md:hidden text-3xl text-blue-900">☰</button>
-        </div>
-      </nav>
-
+      <Header />
       {/* HERO SECTION */}
       <section
         id="home"
@@ -127,16 +96,6 @@ export default function Home() {
              focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none 
              placeholder-gray-400"
               />
-              <select className="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none appearance-none bg-white text-gray-700 font-medium cursor-pointer">
-                <option value="" disabled selected>
-                  Select Your Role
-                </option>
-                <option value="admin">Admin</option>
-                <option value="manager">Manager</option>
-                <option value="developer">Developer</option>
-                <option value="designer">Designer</option>
-                <option value="qa">QA</option>
-              </select>
               <div className="flex justify-between text-sm">
                 <a
                   href="#"
